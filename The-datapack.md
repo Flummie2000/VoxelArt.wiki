@@ -1,3 +1,23 @@
 # The VoxelArt datapack
-VoxelArt is a datapack aimed at builders and map designers to make complex shapes easier to create.
+VoxelArt is a datapack aimed at builders and map designers to make complex, big and organic shapes easier to create.
 It features a fully customizeable brush system which can be modded easily to fit your needs. I aim at making VoxelArt fully multiplayer capeable so vanilla servers can use it as an easy to use alternative to plugins and mods.
+
+# technically
+
+## block placement
+To place blocks without cloning blocks from the world, VoxelArt uses the blockID library. With it VoxelArt can easily replace, place and detect existing blocks while leaving the server owner the option to install a bID with a selected set of blocks.
+
+all block placement behaviour is controlled from vart:entitybased/clickevent
+
+## brush movement
+The brush movement is devided into multiple functions which are applied to the brush depending on the players settings:
+### brush movement
+  
+### brush shape
+  This movement is used to Control the brush parts. Shape has two main variants:
+   1. relative/dynamic shape
+     Relative shape uses axis teleportation by the brush head to move the brushparts. This enables the ability to rotate the brush easily, however the brush shape can't be edited ingame. Each shape has to have its sizes pre-programmed in the function file.
+   2. total/math shape
+     Total shape calculates the position of the brushparts from scores which define the relative position to the brushhead. This makes it possible to post edit the position of each brushpart ingame while disabling the use of rotation. Algorithms can be used to generate new brushpart positions with total shapes.
+### brush melting/hardness
+  This movement controls brush behaviour relative to its current situation. It is used to make shapes blend into the terrain.
