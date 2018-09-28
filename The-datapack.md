@@ -12,9 +12,9 @@ all block placement behaviour is controlled from vart:entitybased/clickevent
 ## brush movement
 The brush movement is devided into multiple functions which are applied to the brush depending on the players settings:
 ### brush movement
-  
+  This movement is used to move the brushhead itself. It can be used to make all sorts of brushmovements which directly influence the brushs position relative to the player. To stop vart from drawing with the brush, the player can be given a score: override.va = 1  Like this, brush movements can even perform algorithmic movements and place blocks by executing the clickevent function manually.
 ### brush shape
-  This movement is used to Control the brush parts. Shape has two main variants:
+  This movement is used to control the brush parts. Shape has two main variants:
    1. relative/dynamic shape
      Relative shape uses axis teleportation by the brush head to move the brushparts. This enables the ability to rotate the brush easily, however the brush shape can't be edited ingame. Each shape has to have its sizes pre-programmed in the function file.
    2. total/math shape
