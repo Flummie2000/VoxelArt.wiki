@@ -16,8 +16,11 @@ The brush movement is devided into multiple functions which are applied to the b
 ### brush shape
   This movement is used to control the brush parts. Shape has two main variants:
    1. relative/dynamic shape
-     Relative shape uses axis teleportation by the brush head to move the brushparts. This enables the ability to rotate the brush easily, however the brush shape can't be edited ingame. Each shape has to have its sizes pre-programmed in the function file.
+
+Relative shape uses axis teleportation by the brush head to move the brushparts. This enables the ability to rotate the brush easily, however the brush shape can't be edited ingame. Each shape has to have its sizes pre-programmed in the function file.
+
    2. total/math shape
-     Total shape calculates the position of the brushparts from scores which define the relative position to the brushhead. This makes it possible to post edit the position of each brushpart ingame while disabling the use of rotation. Algorithms can be used to generate new brushpart positions with total shapes.
+
+Total shape calculates the position of the brushparts from scores which define the relative position to the brushhead. This makes it possible to post edit the position of each brushpart ingame while disabling the use of rotation. Algorithms can be used to generate new brushpart positions with total shapes.
 ### brush melting/hardness
   This movement controls brush behaviour relative to its current situation. It is used to make shapes blend into the terrain.
