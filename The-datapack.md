@@ -5,7 +5,7 @@ It features a fully customizeable brush system which can be modded easily to fit
 # technically
 
 ## block placement
-To place blocks without cloning blocks from the world, VoxelArt uses the blockID library. With it VoxelArt can easily replace, place and detect existing blocks while leaving the server owner the option to install a bID with a selected set of blocks.
+To place blocks without cloning blocks from the world, VoxelArt uses the [bID wiki](https://github.com/Flummie2000/blockID-library/wiki/The-datapack). With it VoxelArt can easily replace, place and detect existing blocks while leaving the server owner the option to install a bID with a selected set of blocks.
 
 all block placement behaviour is controlled from vart:entitybased/clickevent
 
